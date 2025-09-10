@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<svg id="mysvg"  width="500" height="500" xmlns="https://www.w3.org/2000/svg">
+</svg>
+
+<script>
+    const svg=document.getElementById('mysvg');
+    const circle=document.createElementNS('http://www.w3.org/2000/svg','circle');
+    circle.setAttribute('cx','250');
+    circle.setAttribute('cy','250');
+    circle.setAttribute('r','50');
+    circle.setAttribute('fill','red')
+    svg.appendChild(circle);
+</script>
+
+</body>
+</html>

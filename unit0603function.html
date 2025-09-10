@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="divbg()">
+
+
+            <style>
+                *{
+                    box-sizing: border-box;
+                }
+
+                div{
+                    border: 1px solid;
+                    border-radius: 50%;
+                    width: 200px;
+                    height: 200px;
+                    background-size: contain;
+                    display: inline-flex;
+                    justify-content: center;
+                    align-items: center;
+                    margin: 1.25rem;
+
+
+                    border: 3px transparent solid;
+                    transition: transfrom 1.0s ease-in-out,border 1.0s ease-in-out;
+                }
+
+                div:hover{
+                    border: 3px gold solid;
+                    transform: scale(1.2);
+                }
+/*
+                div:nth-of-type(1){background-image: url(images/drink/1.jpg);}
+                div:nth-of-type(2){background-image: url(images/drink/2.jpg);}
+                div:nth-of-type(3){background-image: url(images/drink/3.jpg);}
+                div:nth-of-type(4){background-image: url(images/drink/4.jpg);}
+*/
+                span{
+                    background-color: antiquewhite;
+                    color: blueviolet;
+                    border-radius: 25px;
+                    padding: 0.8rem;
+                }
+
+                span:hover{
+                    background-color: aquamarine;
+                    cursor: pointer;
+                }
+
+                p{
+                    display: inline-flex;
+                    width: 200px;
+                    margin: 1.25rem;
+                }
+
+
+
+
+            </style>
+
+<h1>函數四種基本狀態</h1>
+<hr>
+<div><span onclick="myfun()">無參數 , 無傳回值</span> </div>
+<div><span onclick="youfun('愛摳摳',10)">有參數 , 無傳回值</span> </div>
+<div><span onclick="document.querySelector('p:nth-of-type(3)').innerHTML=hisfun()">無參數 , 有傳回值</span> </div>
+<div><span onclick="document.querySelector('p:nth-of-type(4)').innerHTML=herfun('愛摳摳',20)">有參數 , 有傳回值</span> </div>
+
+
+
+
+<hr>
+<p></p>
+<p></p>
+<p></p>
+<p></p>
+
+<script>
+
+
+    function myfun(){
+        document.querySelector('p:nth-of-type(1)').innerHTML='美式咖啡,買一送一';
+    }
+
+        function youfun(name,qty){
+        document.querySelector('p:nth-of-type(2)').innerHTML=name+'訂購'+qty+'杯拿鐵';
+    }
+
+        function hisfun(){
+            return '拿鐵讚';
+      
+    }
+
+            function herfun(name,qty){
+            var price=120;
+            var total=price*qty;
+            var str=name+'訂購'+qty+'杯'+total+'元';
+            return str;
+       
+    }
+
+
+    function divbg(){
+        for (var i=1;i<=4;i++)
+    {
+        document.querySelector('div:nth-of-type('+i+')').style.backgroundImage='url(images/drink/'+i+'.jpg)';
+    }
+        
+    }
+
+
+</script>
+
+
+    
+</body>
+</html>

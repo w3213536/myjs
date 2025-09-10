@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <div id="demo1"> </div>
+    <div id="demo2"> </div>
+    <div id="demo3"> </div>
+    <div id="demo4"> </div>
+
+    <script>
+        const demo1=document.getElementById('demo1');
+        const demo2=document.getElementById('demo2');
+        const demo3=document.getElementById('demo3');
+        const demo4=document.getElementById('demo4');
+
+
+        var myfun=()=>{demo1.innerHTML='卡布奇諾'}
+        myfun();
+
+        var yorfun=(name,coffee)=>{demo2.innerHTML=name+'咖啡是'+coffee}
+        yorfun('曾愛喝','拿鐵')
+
+
+
+        var hisfun=()=>'陪你喝哪非';
+        demo3.innerHTML=hisfun();
+
+
+        /*var herfun=(price,qty)=>'咖啡價格' + price + '元  數量 '+qty+'總共'+(price*qty);*/
+        var herfun=(price,qty)=>`價格${price}元  數量 ${qty}總共${price*qty}`;
+        demo4.innerHTML=herfun(120,20)
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS variable</title>
+</head>
+<body>
+
+    <script>
+        var name='';
+        var height=0.0;
+        var weight=0.0;
+        var gender="";
+        var marriage=false;
+    
+         name='愛待完';
+         height=170;
+         weight=60;
+         gender="男";
+         marriage=true;
+
+
+
+
+         var emp={
+            no:1,
+            name:'花不完',
+            h:175.5,
+            w:65.5,
+            gender:'女',
+            marriage:false
+         }
+
+         document.write("<h1>best employee health management system </h1>");
+         document.write("<hr>");
+         document.write("姓名:"+name+"<br>");
+         document.write("身高:"+height+"cm<br>");
+         document.write("體重:"+weight+"kg<br>");
+         document.write("性別:"+gender+"<br>");
+         document.write("婚姻:"+marriage+"<br>");
+
+
+         document.write("<h1>best employee health management system </h1>");
+         document.write("<hr>");
+         document.write("姓名:"+emp.name+"<br>");
+         document.write("身高:"+emp.h+"cm<br>");
+         document.write("體重:"+emp.w+"kg<br>");
+         document.write("性別:"+emp.gender+"<br>");
+         document.write("婚姻:"+emp.marriage+"<br>");
+
+         emp=null
+
+
+        //document.write("姓名:"+emp.name+"<br>");
+        //F12 點選 Console  顯示錯誤訊息
+        //錯誤訊息
+        //unit0501var.html:55 Uncaught TypeError: Cannot read properties of null (reading 'name')
+        //at unit0501var.html:55:34Understand this error
+        //unit0501var.html:92 Live reload enabled.
+
+        document.write("~~~~~~~~~~~~~~~~the end~~~~~~~~~~~~~~~~");
+
+
+
+    </script>
+
+
+</body>
+</html>

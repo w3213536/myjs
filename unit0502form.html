@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+
+
+
+<h1>員工健康管理系統</h1>
+<input type="text" placeholder="name" id="name"></br>
+<input type="number" placeholder="height" id="h"></br>
+<input type="number" placeholder="weight" id="w"></br>
+<input type="radio" id="male" name="gernder" checked>男
+<input type="radio" id="female" name="gernder">女</br>
+<button onclick="standard()">CALC</button>
+<p id="result"></p>
+
+    <script>
+        function standard(){
+
+            var name='';
+            //var name=ocument.getElementById('name').value;
+            var h=0.0;
+            var w=0.0;
+            var gender='';
+
+
+        if( name===' ' || h==0 || w==0 )
+        {
+           alert("請輸入資訊");
+           return; 
+        }
+
+
+            if(document.getElementById('male').checked)
+            {
+                gender='男'
+            }
+            else
+            {
+                gender='女'
+            }
+
+                name=document.getElementById('name').value;
+                h=document.getElementById('h').value;
+                w=document.getElementById('w').value;
+
+                document.getElementById('result').innerHTML="姓名:"+name+"<br>"
+                                                           +"身高:"+h+"cm<br>"
+                                                           +"體重:"+w+"kg<br>"
+                                                           +"性別:"+gender+"<br>";
+        }
+
+
+    </script>
+
+
+    
+</body>
+</html>

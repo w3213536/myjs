@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     <input type="number" id="temp" placeholder="Enter Temperature" ><br>
+        <input type="number" id="humidity" placeholder="Enter Humidity"><br>
+        <button onclick="setData()">SET</button>
+        <button onclick="getData(0)">GET</button>    
+        <button onclick="myClear()">CLEAR</button>  
+        <div id="demo"> </div>  
+
+        <a href="unit1102storage.html">連結</a>
+
+        <script>
+            /*
+            
+            Web Storage API ,提供了瀏覽器儲存 key/value pair的機制
+            Web Storage 內部2程機制:            
+            sessionStorage            
+            localStorage            
+            */
+
+            function setData(){
+                window.localStorage.setItem('temp',temp.value);
+                window.localStorage.setItem('humidity',humidity.value);
+                window.alert("localStorage SET OK!! ");
+            }
+
+            function getData(){
+                var t=window.localStorage.getItem('temp');
+                var h=window.localStorage.getItem('humidity');
+                demo.innerHTML=`温度：${t}<br>
+                                濕度：${h}<br>`
+            }
+
+               function myClear(){
+                window.localStorage.clear();
+                Window.alert('localStrorage clear ok!');
+            }
+
+        </script>
+    
+</body>
+</html>

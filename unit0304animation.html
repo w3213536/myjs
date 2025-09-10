@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<style>
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0px;
+}
+
+
+div{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    border-radius: 50%;
+    cursor: pointer;
+    /*border: 1px solid red;*/
+}
+
+
+/*.animated{*/
+div:not(.animated){
+    background-image: url(images/drink/1.jpg);
+    background-size: contain;
+    border: 1.25em gold solid;
+}
+
+
+div:hover .animated{
+    animation-play-state: paused;
+}
+
+.animated{
+    position: absolute;
+    animation: aroundcircle 6s linear infinite;
+}
+
+
+@keyframes aroundcircle{
+    0%{transform: rotate(0deg) translate(150px);}
+    25%{transform: rotate(90deg) translate(150px);}
+    50%{transform: rotate(180deg) translate(150px);}
+    75%{transform: rotate(270deg) translate(150px);}
+    100%{transform: rotate(360deg) translate(150px);}
+}
+
+
+</style>
+</head>
+<body>
+
+
+<div>
+<div class="animated">
+    <img src="images/icon3.png" alt="icon">
+</div> 
+</div>    
+
+</body>
+</html>

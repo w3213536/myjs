@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cafe time (RWD)</title>
+
+
+<style>
+
+    *{
+        box-sizing: border-box;
+    }
+
+
+body{
+    margin: 0px;
+}
+
+
+nav{
+    background-color: chartreuse;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0px;
+    display: inline-flex;
+}
+
+
+nav a{
+    color: cornflowerblue;
+    text-decoration: none;
+}
+
+
+nav li{
+    padding: 0.8vw;
+
+}
+
+nav li:hover{
+    background-color: bisque;
+}
+
+/*nav 裡有兩個 ul 用這樣來表示區分*/
+nav ul:nth-child(2){
+    /*nav ul:nth-child(2{*/
+    float: right;
+}
+
+
+[class *='col-']{
+    width: 100%;
+    float: left;
+    padding: 15px;
+}
+
+header{
+        width: 100%;
+        height: 25vh;
+        /*background-color: aquamarine;*/
+        background-image: url('images/coffee08.jpg');
+        background-size: cover;
+        color: aquamarine;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h1{
+        color: aquamarine;
+        font-size: 5rem;
+    }
+
+@media screen and (min-width:992px) {
+    .col-m-1{width: 8.33%;}
+    .col-m-2{width: 16.67%;}
+    .col-m-3{width: 25.00%;}
+    .col-m-4{width: 33.33%;}
+    .col-m-5{width: 41.67%;}
+    .col-m-6{width: 50.00%;}
+    .col-m-7{width: 58.33%;}
+    .col-m-8{width: 66.67%;}
+    .col-m-9{width: 75.00%;}
+    .col-m-10{width: 83.33%;}
+    .col-m-11{width: 91.67%;}
+    .col-m-12{width: 100%;}
+}
+
+@media only screen and (min-width:1200px) {
+    .col-1{width: 8.33%;}
+    .col-2{width: 16.67%;}
+    .col-3{width: 25.00%;}
+    .col-4{width: 33.33%;}
+    .col-5{width: 41.67%;}
+    .col-6{width: 50.00%;}
+    .col-7{width: 58.33%;}
+    .col-8{width: 66.67%;}
+    .col-9{width: 75.00%;}
+    .col-10{width: 83.33%;}
+    .col-11{width: 91.67%;}
+    .col-12{width: 100%;}
+}
+
+menu ul{
+    list-style-type: none;
+    padding: 0px;
+}
+
+menu li{
+    padding: 8px;
+    border-bottom: 1px chocolate solid;
+    margin-bottom: 8px;
+}
+
+menu li a{
+    text-decoration: none;
+    color: aquamarine;
+}
+
+menu li:hover{
+    background-color: bisque;
+}
+
+
+con{
+    margin: 80% 8px 80% 8px;
+}
+
+iframe{
+    width: 100%;
+    height: 45vh;
+    border: none;
+    overflow: auto;
+}
+
+menu iframe{
+    border-radius: 8px;
+} 
+
+
+#bean{
+    width: 100%;
+}
+
+
+footer{
+        position: fixed;
+        bottom: 0px;
+        left: 0px;
+        background-color: lightblue;
+        color: chocolate;
+        width: 100%;
+        text-align: center;
+    }
+
+</style>
+
+
+
+</head>
+<body>
+
+
+    <!-- 導覽--->
+    <nav>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT US</a></li>
+            <li><a href="#">PRODUCT</a></li>
+            <li><a href="#">SERVICE</a></li>
+            <li><a href="#">INFO</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="login.html" target="coffeefriend">login</a></li>
+        </ul>
+
+    </nav>
+
+
+
+    <!-- 導覽--->
+    <header>
+        <h1>welcome to cafe time</h1>
+    </header>
+    
+
+
+
+    <!-- 主題內容--->
+    <main>
+        <!-- 選單--->
+        <menu class="col-3 col-m-4">
+            <ul>
+                <li><a href="coffee1.html" target="coffeefriend">咖啡的歷史起源</a></li>
+                <li><a href="coffee2.html" target="coffeefriend">咖啡樹的品種</a></li>
+                <li><a href="coffee3.html" target="coffeefriend">阿拉比卡咖啡</a></li>
+                <li><a href="coffee4.html" target="coffeefriend">羅布斯塔咖啡</a></li>
+            </ul>
+
+
+            <audio controls="">
+                <source src="sounds/baha.mp3" type="audio/mpeg">
+            </audio>
+
+
+            <video controls="" style="width: 100%; border-radius: 8px;">
+                <source src="videos/coffee1.mp4" type="video/mp4">
+            </video>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/ITAiiJj69vM?si=xpRGcRMTVRz3n9Io" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </menu>
+
+
+        <!-- 內容顯示--->
+        <div class="col-6 col-m-8">
+           <iframe name="coffeefriend" src="coffee1.html"></iframe>
+        </div>
+
+
+        <!-- 廣告文案--->
+        <article class="col-3 col-m-12">
+            <picture>
+                <source srcset="images/arabica.png" media="(max-width:991px)">
+                <source srcset="images/coffee06.jpg" media="(max-width:1199px)">
+                <img src="images/bean3.png" id="bean">
+            </picture>
+            
+        </article>
+
+
+    </main>
+
+    <!-- 頁尾--->
+    <footer>2025 版權所有 | 翻拷必究</footer>
+
+</body>
+</html>

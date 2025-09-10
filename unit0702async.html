@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+<script>
+
+
+
+
+  async function fetchgovdata() {
+        let response =await fetch('https://apiservice.mol.gov.tw/OdService/download/A17000000J-030243-YTl');
+
+        let data=await response.json();
+
+        console.log(data);
+        document.write('截取成功')
+        
+    }
+
+
+
+
+fetchgovdata();
+  
+</script>
+
+    
+</body>
+</html>

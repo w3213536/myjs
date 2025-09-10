@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        div,button{
+            width: 100%;
+            height: 7vh;
+            padding-top: 0.8em;
+            padding-bottom: 0.8em;
+            margin-top:0.8em ;
+            border: 1px gold solid;
+            border-radius: 50px;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.25rem;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+<h1>函數與事件</h1>
+
+<div id="divgoodmorning">good morning</span> </div>
+<div id="divgoodafternoon">good afternoon</span> </div>
+<div id="divlucknumber">luck number</span> </div>
+<button id="btnsyop" style="display: none;">stop</button>
+
+<script>
+
+    const divgoodmorning=document.getElementById("divgoodmorning");
+    const divgoodafternoon=document.getElementById("divgoodafternoon");
+    const divlucknumber=document.getElementById("divlucknumber");
+    const btnsyop=document.getElementById("btnsyop");
+
+
+/*--------------------------------------------------*/
+    divgoodmorning.onclick=function(){
+        window.alert('歐嗨喲');
+    }
+
+    divgoodmorning.onmouseover=function(){
+        this.innerHTML='早安';
+        this.style.cursor='pointer';
+        setbg(this);
+    }
+
+    divgoodmorning.onmouseout=function(){
+        this.innerHTML='good morning';
+        clearnbg(this);
+    }
+
+
+/*--------------------------------------------------*/
+divgoodafternoon.addEventListener('click',greeting);
+divgoodafternoon.addEventListener('mouseenter',function(){
+    this.innerHTML='午安';
+    this.style.cursor='pointer'
+    setbg(this);
+})
+divgoodafternoon.addEventListener('mouseleave',function(){
+    this.innerHTML='good afternoon';
+    clearnbg(this);
+})
+/*--------------------------------------------------*/
+
+divlucknumber.addEventListener('mouseover',function(){
+this.style.height='20vh';
+this.style.fontSize='5em';
+btnsyop.style.display='block';
+
+});
+
+divlucknumber.addEventListener('mousemove',getnumber);
+btnsyop.addEventListener('click',removeEventListener);
+
+
+
+/*--------------------------------------------------*/
+   function setbg(obj){
+        obj.style.backgroundColor='pink';  
+    }
+
+    function clearnbg(obj){
+       obj.style.backgroundColor='inherit';  
+    }
+
+    function greeting(obj){
+       window.alert('摳泥機挖') 
+    }
+
+       function getnumber(){
+       var num=Math.floor(Math.random()*49+1);
+       divlucknumber.innerHTML=num;
+    }
+
+
+
+    function removeEventListener(){
+        divlucknumber.removeEventListener('mousemove',getnumber);
+        Window.alert('不產生醒運數字');
+
+    }
+
+
+
+
+
+</script>
+
+
+    
+</body>
+</html>

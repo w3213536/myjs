@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+<style>
+    div{
+        column-count: 4;
+        column-gap: 1.25em;
+        text-align: justify;
+    }
+</style>
+
+</head>
+<body>
+
+
+
+
+
+
+
+    <button id="btn">load</button>
+    <div id="dome"></div>
+
+
+<script>
+        document.getElementById('btn').onclick=function(){
+
+                   loadajax();
+        }
+     
+  
+
+
+        function loadajax(){
+            var url='coffee.txt';
+            var xhr=new XMLHttpRequest();
+            xhr.onreadystatechange=function(){
+                if(xhr.readyState===4 && this.status===200)
+                {
+                    var obj=xhr.response;
+                    document.getElementById('dome').innerHTML=xhr.responseText;
+                }
+            }
+
+            xhr.open('get',url,true);
+            xhr.send();
+        }
+    </script>
+
+
+    
+</body>
+
+
+    
+
+</html>

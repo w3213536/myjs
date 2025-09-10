@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+    body { margin: 0; font-family: sans-serif; }
+
+    .banner {
+      width: 100%;
+      height: 200px;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(to right, #270f13, #cb0f38, #de178b);
+      color: white;
+      border: 2px solid #fff;
+    }
+
+    .banner img {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      left: 20px;
+      top: 5px;
+      opacity: 0;
+    }
+
+    .text1, .text2 {
+      position: absolute;
+      left: 120px;
+      opacity: 0;
+      font-size: 22px;
+      white-space: nowrap;
+    }
+
+    .text1 {
+      top: 20px;
+    }
+
+    .text2 {
+      top: 50px;
+    }
+
+    .cta {
+      position: absolute;
+      right: 120px;
+      bottom: 20px;
+      padding: 8px 16px;
+      background-color: #ffcc00;
+      color: #000;
+      font-weight: bold;
+      border-radius: 4px;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    .cta:hover {
+      background-color: #ffd633;
+    }
+    </style>
+</head>
+<body>
+
+    <div class="banner" >
+        <img src="images/arabica.png" class="product-img">
+         <div class="text1">全新產品</div>
+         <div class="text2">快來搶</div>
+         <div class="cta">了解更多</div>
+
+    </div>
+
+    <script>
+        var tl = gsap.timeline({repeat: 5, repeatDelay: 1});
+            tl.to(".product-img", {x: 100, duration: 1 , opacity:1.0},"-=0.5");
+            tl.to(".text1", {x: 100, duration: 1 , opacity:1.0},"-=0.5");
+            tl.to(".text2", {x: 100, duration: 1 , opacity:1.0},"-=0.5");
+            tl.to(".cta", {x: 100, duration: 1 , opacity:1.0},"-=0.5");
+    </script>
+    
+</body>
+</html>

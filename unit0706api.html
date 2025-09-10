@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <input type="text" id="city" placeholder="城市名稱">
+    <button onclick="getweather()">查詢</button>
+    <div id="result"></div>
+    
+
+
+    <script>
+    async function getweather() 
+    {
+    const city=document.getElementById('city').value;
+    const apikey='e370c3c31cbc57e409f8ac792afa6d73';
+    const uel=`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apikey}&lang=zh_tw`;
+
+    try
+    {
+
+        const response=await fetch(url);
+        const data=await response.json();
+        if(response.ok)
+        {
+            document.getElementById('result').innerHTML=`
+            <h3>${data.name}天氣</h3>
+            <p>溫度:${data.main.temp}</p>
+            <p>天氣:${data.weather[0].description}</p>`;
+        }
+        else
+        {
+            document.getElementById('result').innerText=`error${data.message}`;
+        }
+
+
+
+  
+    }
+    catch(error)
+    {
+    document.getElementById('result').innerText=`error try again`;
+
+    }
+
+
+
+
+  }
+
+
+    </script>
+</body>
+</html>
